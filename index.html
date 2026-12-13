@@ -1,427 +1,121 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Khairul Nizar - IT Professional Resume</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080f19">
+  <title>Kyrol — IT Helpdesk & Infrastructure</title>
+  <meta name="description" content="Kyrol, an IT helpdesk engineer working with Linux, DNS and hosting. Explore his projects, experience and Lambda desktop experiments.">
+  <link rel="icon" href="lambda.svg">
+  <link rel="preload" href="space.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="landscape.js"></script>
+  <script defer src="script.js"></script>
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="nav-brand">
-                <h2>KN</h2>
-           </div>
-           <button class="mobile-toggle" id="mobile-toggle">
-                <i class="fas fa-bars"></i>
-           </button>
-            <ul class="nav-menu" id="nav-menu">
-                <li><a href="#home" class="nav-link">Home</a></li>
-               <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#experience" class="nav-link">Experience</a></li>
-                <li><a href="#skills" class="nav-link">Skills</a></li>
-                <li><a href="#projects" class="nav-link">Projects</a></li>
-                <li><a href="#achievements" class="nav-link">Achievements</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-                <li><a href="resume.pdf" class="nav-link download-btn" download><i class="fas fa-download"></i> Resume</a></li>
-            </ul>
-        </div>
+<a class="skip" href="#projects">Skip to projects</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#home"><img src="lambda.svg" alt="">Kyrol</a>
+    <nav id="nav" aria-label="Main">
+      <a href="#home" aria-current="location">Home</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#journey">Journey</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
     </nav>
-
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-    <div class="container">
-        <div class="hero-content">
-            <h1 class="hero-title">
-                Hi, I'm <span class="highlight">Khairul Nizar</span>
-            </h1>
-            <h2 class="hero-subtitle">IT Technical Support Specialist</h2>
-            <p class="hero-description">
-                Recent graduate seeking opportunities in IT technical support and cybersecurity. 
-                Experienced in helpdesk support, network infrastructure management, and system administration. 
-                Passionate about continuous learning and working towards certifications like CEH and CISSP.
-            </p>
-            <div class="hero-buttons">
-                <a href="#contact" class="btn btn-primary">Get In Touch</a>
-                <a href="resume.pdf" class="btn btn-secondary" download>
-                    <i class="fas fa-download"></i> Download CV
-                </a>
-            </div>
-            <div class="hero-socials">
-                <a href="mailto:kyrolnizar@gmail.com" class="social-link">
-                    <i class="fas fa-envelope"></i>
-                </a>
-                <a href="https://gnpgroup.com.my/6137-2/">x</a>
-                <a href="tel:+601174263608" class="social-link">
-                    <i class="fas fa-phone"></i>
-                </a>
-                <a href="https://github.com/kiroro123" class="social-link" target="_blank">
-                    <i class="fab fa-github"></i>
-                </a>
-                <a href="https://linkedin.com/in/kyrolnizar" class="social-link" target="_blank">
-                    <i class="fab fa-linkedin"></i>
-                </a>
-            </div>
-        </div>
+    <div class="tools">
+      <button class="terminal-key" id="launch" aria-haspopup="dialog" aria-label="Open terminal" aria-keyshortcuts="/"><i data-icon="terminal"></i>Terminal <kbd>/</kbd></button>
+      <button id="hamburger" aria-controls="nav" aria-expanded="false" aria-label="Menu"><i data-icon="menu"></i></button>
     </div>
-</section>
-
-    <!-- About Section -->
-    <section id="about" class="about">
-    <div class="container">
-        <h2 class="section-title">About Me</h2>
-        <div class="about-content">
-            <div class="about-text">
-                <p>
-                    I am an IT Technical Support professional currently working at Priority Solution Consultant, 
-                    where I provide comprehensive helpdesk support and manage IT infrastructure including servers, 
-                    firewalls, switches, and network devices. My role involves maintaining customer IT systems, 
-                    performing routine network maintenance, and implementing network solutions.
-                </p>
-                <p>
-                    As a dedicated professional, I am continuously learning and perfecting my skills in IT support 
-                    and cybersecurity. I actively participate in Capture The Flag (CTF) competitions and am working 
-                    towards obtaining industry certifications like CEH and CISSP to advance my career in IT security 
-                    and network administration.
-                </p>
-                <div class="about-info">
-                    <div class="info-item">
-                        <i class="fas fa-graduation-cap"></i>
-                        <div>
-                            <h4>Education</h4>
-                            <p>Diploma in Information Technology</p>
-                            <p style="font-size: 0.85rem; color: #9ca3af;">International Islamic College (IIC) - CGPA 2.7</p>
-                        </div>
-                    </div>
-                    <div class="info-item">
-                        <i class="fas fa-briefcase"></i>
-                        <div>
-                            <h4>Current Role</h4>
-                            <p>IT Technical Support</p>
-                            <p style="font-size: 0.85rem; color: #9ca3af;">Priority Solution Consultant (July 2025 - Present)</p>
-                        </div>
-                    </div>
-                    <div class="info-item">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <div>
-                            <h4>Location</h4>
-                            <p>Temerloh, Pahang, Malaysia</p>
-                        </div>
-                    </div>
-                    <div class="info-item">
-                        <i class="fas fa-language"></i>
-                        <div>
-                            <h4>Languages</h4>
-                            <p>Bahasa Melayu, English, Indonesia</p>
-                        </div>
-                    </div>
-                    <div class="info-item">
-                        <i class="fas fa-heart"></i>
-                        <div>
-                            <h4>Interests</h4>
-                            <p>Network Security, CTF, Reading</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home" aria-labelledby="name">
+    <div class="vista" aria-hidden="true">
+      <canvas id="scene" width="720" height="300"></canvas>
+      <canvas id="weather" width="720" height="300"></canvas>
     </div>
-    </section>
-
-    <!-- Experience Section -->
-    <section id="experience" class="experience">
-        <div class="container">
-            <h2 class="section-title">Work Experience</h2>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-date">July 2025 - Present</div>
-                    <div class="timeline-content">
-                        <h3>IT Technical Support</h3>
-                        <h4>Priority Solution Consultant</h4>
-                        <ul>
-                            <li>Provide helpdesk and technical support to end users</li>
-                            <li>Managing and maintaining hardware and software in computers</li>
-                            <li>Desktop PC, printer and IT equipment support, upgrade and maintenance</li>
-                            <li>Maintain and configure existing customer IT systems, PCs, servers, firewalls, switches</li>
-                            <li>Perform routine maintenance on network infrastructure</li>
-                            <li>Assist in setup, installation, and configuration of network devices including routers, switches and firewalls</li>
-                            <li>Work closely with IT staff to implement network solutions and improvements</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-date">August 2024 - June 2025</div>
-                    <div class="timeline-content">
-                        <h3>Sales Promoter</h3>
-                        <h4>Galeri Hidayah Sdn Bhd</h4>
-                        <ul>
-                            <li>Assisted customers with product inquiries and provided excellent customer service</li>
-                            <li>Greeted customers warmly and ensured welcoming store environment</li>
-                            <li>Maintained store cleanliness and organized product displays</li>
-                            <li>Arranged and replenished stock to ensure product availability</li>
-                            <li>Conducted regular stock counts to track inventory levels</li>
-                            <li>Utilized SQL-based POS system for cashiering and entering new products</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-date">March 2024 - July 2024</div>
-                    <div class="timeline-content">
-                        <h3>Technical Support Trainee</h3>
-                        <h4>Mecnote Studio Sdn Bhd</h4>
-                        <ul>
-                            <li>Created job sheets documenting Apple device customer problems</li>
-                            <li>Generated invoices for customers and company</li>
-                            <li>Maintained and repaired Apple devices</li>
-                            <li>Performed formatting and OS installations</li>
-                            <li>Updated and installed software including Adobe Photoshop and Illustrator</li>
-                            <li>Troubleshot device issues (WiFi detection, blank screens, no sound, Apple logo)</li>
-                            <li>Updated customers on device repair status</li>
-                            <li>Posted latest promotions on social media (Facebook/Instagram/TikTok)</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-date">February 2022 - June 2022</div>
-                    <div class="timeline-content">
-                        <h3>Waiter</h3>
-                        <h4>Warung Acu</h4>
-                        <ul>
-                            <li>Provided exceptional customer service ensuring welcoming dining experience</li>
-                            <li>Collaborated with kitchen staff to ensure orders were prepared correctly and served promptly</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="skills">
-    <div class="container">
-        <h2 class="section-title">Technical Skills</h2>
-        <div class="skills-grid">
-            <div class="skill-category">
-                <h3><i class="fas fa-network-wired"></i> Networking & Infrastructure</h3>
-                <div class="skill-tags">
-                    <span class="skill-tag">Network Maintenance</span>
-                    <span class="skill-tag">Firewall Configuration</span>
-                    <span class="skill-tag">Switch Configuration</span>
-                    <span class="skill-tag">Router Setup</span>
-                </div>
-            </div>
-
-            <div class="skill-category">
-                <h3><i class="fas fa-headset"></i> Technical Support</h3>
-                <div class="skill-tags">
-                    <span class="skill-tag">Helpdesk Support</span>
-                    <span class="skill-tag">Windows Troubleshooting</span>
-                    <span class="skill-tag">Mac Troubleshooting</span>
-                    <span class="skill-tag">Apple Device Support</span>
-                    <span class="skill-tag">OS Installation</span>
-                    <span class="skill-tag">Hardware Maintenance</span>
-                </div>
-            </div>
-
-            <div class="skill-category">
-                <h3><i class="fas fa-code"></i> Programming Languages</h3>
-                <div class="skill-tags">
-                    <span class="skill-tag">Python</span>
-                    <span class="skill-tag">HTML</span>
-                    <span class="skill-tag">CSS</span>
-                    <span class="skill-tag">Java</span>
-                    <span class="skill-tag">C++</span>
-                </div>
-            </div>
-
-            <div class="skill-category">
-                <h3><i class="fas fa-database"></i> Database & Tools</h3>
-                <div class="skill-tags">
-                    <span class="skill-tag">MySQL</span>
-                    <span class="skill-tag">SQLite</span>
-                    <span class="skill-tag">VMware</span>
-                    <span class="skill-tag">SQL-based POS</span>
-                </div>
-            </div>
-
-            <div class="skill-category">
-                <h3><i class="fas fa-palette"></i> Software & Frameworks</h3>
-                <div class="skill-tags">
-                    <span class="skill-tag">Flask</span>
-                    <span class="skill-tag">Scapy</span>
-                    <span class="skill-tag">Adobe Photoshop</span>
-                    <span class="skill-tag">Adobe Illustrator</span>
-                </div>
-            </div>
-        </div>
+    <div class="wrap intro">
+      <div class="hello"><span>&gt;_</span> Hello, I'm</div>
+      <h1 id="name">Kyrol<span>.</span></h1>
+      <div class="role">IT Helpdesk Engineer <em>L1/L2</em></div>
+      <p>I keep hosting services running, from Linux servers to DNS and email. After hours, I tinker with my own systems.</p>
+      <div class="actions">
+        <a href="#projects" class="btn main-btn">Explore projects <i data-icon="down"></i></a>
+        <a class="btn" href="#about">About me <i data-icon="arrow"></i></a>
+      </div>
     </div>
-</section>
+    <div class="wrap landscape-info">
+      <div class="local"><i data-icon="pin"></i> Malaysia <span></span> <time>MYT</time></div>
+      <div class="controls" role="group" aria-label="Landscape controls">
+        <button id="cycle"><i data-icon="moon"></i><span>Night</span></button>
+        <button id="rain" aria-label="Rain" aria-pressed="false" title="Rain"><i data-icon="rain"></i></button>
+        <button id="sound" aria-label="Ambient sound" aria-pressed="false" title="Ambient sound"><i data-icon="mute"></i></button>
+        <button id="motion" aria-label="Pause animation"><i data-icon="pause"></i></button>
+      </div>
+    </div>
+  </section>
+  <section id="projects" class="wrap section">
+    <div class="heading">
+      <div><div class="kicker">01 / Projects</div><h2>Selected work<span>.</span></h2></div>
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button aria-pressed="true">All</button><button aria-pressed="false">Personal</button><button aria-pressed="false">Work</button><button aria-pressed="false">Concept</button>
+      </div>
+    </div>
+    <div class="cards" id="gallery"></div>
+    <noscript>Enable JavaScript to explore the interactive gallery.</noscript>
+    <button class="more" id="more">Show all projects <i data-icon="chevron"></i></button>
+  </section>
+  <section id="skills" class="wrap section">
+    <div class="kicker">02 / Skills</div>
+    <h2>What I work with<span>.</span></h2>
+    <div class="skills">
+      <article><i data-icon="server"></i><h3>Systems & hosting</h3><p>I provision servers, look after hosting accounts and trace service interruptions.</p><div class="chips"><span>AlmaLinux</span><span>Windows Server</span><span>VMware</span><span>RAID 1</span></div></article>
+      <article><i data-icon="globe"></i><h3>DNS, mail & TLS</h3><p>I manage DNS zones, investigate mail delivery and handle certificate renewals.</p><div class="chips"><span>BIND9</span><span>SmarterMail</span><span>Cloudflare</span><span>SSL/TLS</span></div></article>
+      <article><i data-icon="terminal"></i><h3>Code & automation</h3><p>I build small tools and workflows with AI assistance, then trace and test the results.</p><div class="chips"><span>Python</span><span>Flask</span><span>SQLAlchemy</span><span>n8n</span><span>Basic Bash</span></div></article>
+    </div>
+  </section>
+  <section id="journey" class="wrap section split">
+    <div><div class="kicker">03 / Journey</div><h2>My path into IT<span>.</span></h2><p>Next, I’m working towards infrastructure and platform engineering.</p></div>
+    <ol class="timeline">
+      <li><small>Operations</small><h3>Hosting support</h3><p>Working across Linux and Windows servers with a focus on DNS and mail delivery.</p></li>
+      <li><small>Support</small><h3>Hardware and networking</h3><p>Helping people get back online and keeping their everyday tools running.</p></li>
+      <li><small>Learning</small><h3>Application development</h3><p>Exploring how data moves between a browser, a Python web application and a database.</p></li>
+    </ol>
+  </section>
+  <section id="about" class="wrap section split">
+    <div><div class="kicker">04 / About</div><h2>Beyond the ticket<span>.</span></h2>
+      <p>When an email goes missing, I want to know where it stopped. That habit of following a problem across layers is what drew me to infrastructure.</p>
+      <p>Lambda is the name I give my personal experiments. They range from a desktop shortcut I use to a whole estate I’ve imagined.</p>
+      <p>Outside IT, I make time for motorcycle rides, atmospheric music and questions about physics and consciousness.</p>
+    </div>
+    <div class="lab">
+      <div class="lab-title"><img src="lambda.svg" alt=""> Lambda ecosystem</div>
+      <div class="nodes" role="group" aria-label="Explore Lambda">
+        <button aria-pressed="true" data-id="hybrid">Hybrid</button><button aria-pressed="false" data-id="homelab">Homelab</button><button aria-pressed="false" data-id="estate">Estate</button>
+      </div>
+      <div id="focus" aria-live="polite"></div>
+    </div>
+  </section>
+  <section class="wrap section" id="contact">
+    <div class="kicker">05 / Contact</div>
+    <h2>Get in touch<span>.</span></h2>
+    <div class="contact-row">
+      <a href="https://github.com/kiroro123">github.com/kiroro123 <i data-icon="arrow"></i></a>
+      <button id="copy"><i data-icon="copy"></i> <span aria-live="polite">Copy profile link</span></button>
+    </div>
 
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <div class="container">
-            <h2 class="section-title">Projects</h2>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <div class="project-icon">
-                        <i class="fas fa-network-wired"></i>
-                    </div>
-                    <h3>Network Analyzer</h3>
-                    <h4>International Islamic College (IIC) - Diploma Project</h4>
-                    <p>
-                        Developed a standalone small network-related project that monitors and displays TCP/IP and UDP traffic 
-                        along with network addresses. Built using Python and Scapy library, functioning similarly to Wireshark 
-                        for packet analysis and network troubleshooting.
-                    </p>
-                    <div class="project-tech">
-                        <span class="tech-tag">Python</span>
-                        <span class="tech-tag">Scapy</span>
-                        <span class="tech-tag">Network Analysis</span>
-                        <span class="tech-tag">TCP/IP</span>
-                    </div>
-                </div>
-                
-                <div class="project-card">
-                    <div class="project-icon">
-                        <i class="fas fa-calendar-check"></i>
-                    </div>
-                    <h3>Booking Website</h3>
-                    <h4>Mecnote Studio Sdn Bhd - Internship Project</h4>
-                    <p>
-                        Built a comprehensive booking system for Apple device repair services featuring delivery, pickup, 
-                        and booking functionality. Flask manages the backend with routes for booking repair slots and 
-                        scheduling pickups/deliveries. SQLite stores user details, bookings, and repair statuses. 
-                        The frontend is designed with HTML/CSS for optimal usability with real-time updates.
-                    </p>
-                    <div class="project-tech">
-                       <span class="tech-tag">Python</span>
-                        <span class="tech-tag">Flask</span>
-                        <span class="tech-tag">SQLite</span>
-                        <span class="tech-tag">HTML/CSS</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-   </section>
-
-   <!-- Achievements Section -->
-   <section id="achievements" class="achievements">
-       <div class="container">
-           <h2 class="section-title">Achievements & Awards</h2>
-           <div class="achievements-grid">
-               <div class="achievement-card">
-                   <div class="achievement-icon">
-                       <i class="fas fa-trophy"></i>
-                   </div>
-                   <h3>System Override CTF</h3>
-                   <h4>Exploit3rs X BarqSec</h4>
-                   <p>
-                       Participated individually in the System Override Capture The Flag competition, 
-                       completing multi-domain challenges including file and memory forensics, cipher analysis, 
-                       binary reversing, intelligence gathering, and web exploitation. Applied practical offensive 
-                       security techniques under time-pressure.
-                   </p>
-                   <div class="achievement-tags">
-                       <span class="achievement-tag">Forensics</span>
-                       <span class="achievement-tag">Binary Reversing</span>
-                       <span class="achievement-tag">Web Exploitation</span>
-                   </div>
-               </div>
-
-               <div class="achievement-card">
-                   <div class="achievement-icon">
-                       <i class="fas fa-shield-alt"></i>
-                   </div>
-                   <h3>IBOH 2025</h3>
-                   <h4>Asia Pacific University (APU)</h4>
-                   <p>
-                       Competed in IBOH 2025 cybersecurity competition, engaging in multi-domain cybersecurity 
-                       challenges and applying hands-on techniques in problem-solving, vulnerability analysis, 
-                       and investigative workflows.
-                   </p>
-                   <div class="achievement-tags">
-                       <span class="achievement-tag">Cybersecurity</span>
-                       <span class="achievement-tag">Problem Solving</span>
-                       <span class="achievement-tag">Vulnerability Analysis</span>
-                   </div>
-               </div>
-           </div>
-       </div>
-   </section>
-
-   <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
-            <div class="contact-content">
-                <p class="contact-description">
-                    I'm seeking a role that allows me to continue learning and perfecting my skills while providing 
-                    high-quality work. I'm working towards certifications like CEH and CISSP to upgrade my career path. 
-                    Feel free to reach out if you'd like to connect!
-                </p>
-                <div class="contact-info">
-                    <a href="mailto:kyrolnizar@gmail.com" class="contact-item">
-                        <i class="fas fa-envelope"></i>
-                        <span>kyrolnizar@gmail.com</span>
-                    </a>
-                    <a href="tel:+601174263608" class="contact-item">
-                        <i class="fas fa-phone"></i>
-                        <span>+60 11-7426 3608</span>
-                    </a>
-                    <div class="contact-item">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <span>Lot 8873, Jalan Sri Kemuning, 28000, Temerloh, Pahang</span>
-                    </div>
-                </div>
-                
-                <div class="references">
-                    <h3>References</h3>
-                    <div class="reference-grid">
-                        <div class="reference-card">
-                            <h4>Nurul Huda</h4>
-                            <p>HR</p>
-                            <p>Priority Solution Sdn Bhd</p>
-                            <a href="mailto:nurul@prioritysolution.com">nurul@prioritysolution.com</a>
-                            <p>+60 12-388 1655</p>
-                        </div>
-                        <div class="reference-card">
-                            <h4>Pn Badriah</h4>
-                            <p>Manager</p>
-                            <p>Galeri Hidayah Sdn Bhd</p>
-                            <a href="mailto:hr@galerihidayah.com">hr@galerihidayah.com</a>
-                            <p>011-5680 5044</p>
-                        </div>
-                        <div class="reference-card">
-                            <h4>En Ashraf</h4>
-                            <p>Chief Executive Officer</p>
-                            <p>Mecnote Studio Sdn Bhd</p>
-                            <a href="mailto:mecnote.hr@gmail.com">mecnote.hr@gmail.com</a>
-                            <p>+60 16-358 4040</p>
-                        </div>
-                        <div class="reference-card">
-                            <h4>Miss Jannah</h4>
-                            <p>Supervisor</p>
-                            <p>International Islamic College</p>
-                            <a href="mailto:iicjannah@gmail.com">iicjannah@gmail.com</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <p>&copy; 2025 Khairul Nizar. All rights reserved.</p>
-        </div>
-    </footer>
-    <script src="script.js"></script>
-</body>
-</html>
+  </section>
+</main>
+<footer class="wrap"><span>© <span id="year">2026</span> Kyrol</span><a href="#home">Back to top <i data-icon="up"></i></a></footer>
+<dialog id="detail" aria-labelledby="detailTitle"><div id="detail-content"></div><button class="close" aria-label="Close project"><i data-icon="x"></i></button></dialog>
+<dialog id="console" aria-labelledby="consoleTitle">
+  <div class="console-top" id="consoleTitle"><i data-icon="terminal"></i> kyrol@lambda &nbsp; ~ <button class="close" aria-label="Close terminal"><i data-icon="x"></i></button></div>
+  <div id="log" role="log">Portfolio terminal · simulation only
+Type help or choose a shortcut.</div>
+  <form autocomplete="off"><label for="cmd">λ ~ &gt;</label><input aria-label="Terminal command" maxlength="80" type="text" autocapitalize="off" spellcheck="false" id="cmd"><button aria-label="Run command">↵</button></form>
+  <div class="shortcuts"><button>help</button><button>whoami</button><button>projects</button><button>skills</button><button>contact</button><button>clear</button></div>
+</dialog>
+</body></html>
